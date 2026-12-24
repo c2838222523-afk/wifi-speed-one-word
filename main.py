@@ -1,6 +1,8 @@
 import os
 
-ENTRY = "Pigeon — a carrier pigeon just lapped my download twice."
+# One word for the Wi-Fi speed, then a note of eight words or fewer:
+# the connection is so fast the answer lands before the question.
+ENTRY = "Telepathic — A: \"Burger.\" B: \"What're you eating?\""
 
 
 def main() -> None:
