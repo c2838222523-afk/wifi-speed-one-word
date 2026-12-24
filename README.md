@@ -12,7 +12,7 @@ One unforgettable word for my Wi-Fi speed right now, backed by an eight-word not
 python3 main.py
 ```
 
-Writes the single line (56 characters) to `/output/entry.txt` and prints it.
+Writes the single line (50 characters) to `/output/entry.txt` and prints it. The Wi-Fi is so fast the answer arrives before the question.
 
 ---
 
